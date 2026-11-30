@@ -1,6 +1,12 @@
 @import libatari800;
 
 // A consumer supplies these frontend callbacks when linking the engine.
+int UI_is_active;
+int UI_alt_function = -1;
+char UI_atari_files_dir[UI_MAX_DIRECTORIES][FILENAME_MAX];
+char UI_saved_files_dir[UI_MAX_DIRECTORIES][FILENAME_MAX];
+int UI_n_atari_files_dir;
+int UI_n_saved_files_dir;
 int UI_show_hidden_files;
 int UI_SelectCartType(int type) { return type; }
 void UI_Run(void) {}
