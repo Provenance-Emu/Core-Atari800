@@ -3,8 +3,11 @@
 Static Atari800 engine for Apple platforms. Provenance's Swift and Objective-C
 wrappers live in the Provenance repository.
 
-Add `https://github.com/Provenance-Emu/Core-Atari800.git` at version `0.1.1`
+Add `https://github.com/Provenance-Emu/Core-Atari800.git` at version `0.1.2`
 and depend on the `libatari800` product.
+
+The XCFramework installs all exported headers and its module map under
+`Headers/libatari800/`. Import `libatari800` or use qualified header paths.
 
 | Platform | Minimum OS | Architectures |
 | --- | --- | --- |

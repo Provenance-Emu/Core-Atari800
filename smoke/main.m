@@ -1,3 +1,10 @@
+#if !__has_include(<libatari800/input.h>) || !__has_include(<libatari800/config.h>)
+#error "The Atari800 public headers must be installed under libatari800/"
+#endif
+#if __has_include("input.h") || __has_include("config.h")
+#error "The isolated Atari800 package must not install unqualified input.h or config.h"
+#endif
+
 @import libatari800;
 
 // A consumer supplies these frontend callbacks when linking the engine.
