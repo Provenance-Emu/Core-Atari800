@@ -8,8 +8,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "libatari800",
-            url: "https://github.com/Provenance-Emu/Core-Atari800/releases/download/v0.1.2/libatari800.xcframework.zip",
-            checksum: "94e584c728d99af2f800b1f3f96c6a2054416f9a69f2b2c20cfa4cb3b39aaecd"
+            url: "https://github.com/Provenance-Emu/Core-Atari800/releases/download/v0.1.3/libatari800.xcframework.zip",
+            checksum: "d504e321c5da468576573d736c913d823c5e53760fb0a1f1b07d9e3cff0a147b"
         )
     ]
 )
